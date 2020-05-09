@@ -1,5 +1,3 @@
-## Padrões de branch
-
 Todas as alterações devem ser feitas em branches paralelas e mergeado para a branch master via Pull Request
 
 Padrão de nomenclatura de branch:
