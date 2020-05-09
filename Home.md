@@ -1,0 +1,1 @@
+Aqui estão centralizadas as informações padrões sobre como contribuir para o projeto
